@@ -39,3 +39,8 @@ Thumbs.db
 .idea/
 *.swp
 *.swo
+
+# Cloudflare / OpenNext
+.open-next/
+.dev.vars
+.wrangler/
